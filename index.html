@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>attack.po - پێشکەوتنی گەشەپێدەر</title>
+
+    <!-- Box Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <!-- Alpine.js -->
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body x-data="{
+    showMenu: false,
+    currentSection: 'home',
+    scrolled: false
+}" x-init="
+    window.addEventListener('scroll', () => {
+        scrolled = window.scrollY > 50;
+    });
+">
+
+
+    <!-- Navigation -->
+    <nav class="navbar" :class="{ 'scrolled': scrolled }">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="logo.jpg" alt="Logo" class="logo-img">
+                <span class="logo-text">attack.po</span>
+            </div>
+
+            <div class="nav-menu">
+                <a href="#home" class="nav-link" @click="currentSection = 'home'">
+                    <i class='bx bx-home'></i> سەرەتا
+                </a>
+                <a href="#about" class="nav-link" @click="currentSection = 'about'">
+                    <i class='bx bx-user'></i> دەربارە
+                </a>
+                <a href="#services" class="nav-link" @click="currentSection = 'services'">
+                    <i class='bx bx-briefcase'></i> خزمەتگوزاری
+                </a>
+                <a href="#contact" class="nav-link" @click="currentSection = 'contact'">
+                    <i class='bx bx-message-dots'></i> پەیوەندی
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="gradient-bg"></div>
+            <div class="particles">
+                <span style="--i:1"></span>
+                <span style="--i:2"></span>
+                <span style="--i:3"></span>
+                <span style="--i:4"></span>
+                <span style="--i:5"></span>
+                <span style="--i:6"></span>
+                <span style="--i:7"></span>
+                <span style="--i:8"></span>
+                <span style="--i:9"></span>
+                <span style="--i:10"></span>
+            </div>
+        </div>
+
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">بەخێربێن بۆ</span>
+                <span class="title-main">attack.po</span>
+            </h1>
+            <p class="hero-subtitle">HTML • CSS • JavaScript • Alpine.js • Tailwind • Bootstrap • Laravel • Livewire • Flutter</p>
+
+            <!-- Social Media Links -->
+            <div class="social-links">
+                <a href="https://t.me/bliind1233" target="_blank" class="social-btn telegram"
+                   x-data="{ hover: false }"
+                   @mouseenter="hover = true"
+                   @mouseleave="hover = false">
+                    <i class='bx bxl-telegram'></i>
+                    <span x-show="hover" x-transition>Telegram</span>
+                </a>
+                <a href="https://snapchat.com/add/bliind.i0" target="_blank" class="social-btn snapchat"
+                   x-data="{ hover: false }"
+                   @mouseenter="hover = true"
+                   @mouseleave="hover = false">
+                    <i class='bx bxl-snapchat'></i>
+                    <span x-show="hover" x-transition>Snapchat</span>
+                </a>
+                <a href="#" target="_blank" class="social-btn instagram"
+                   x-data="{ hover: false }"
+                   @mouseenter="hover = true"
+                   @mouseleave="hover = false">
+                    <i class='bx bxl-instagram'></i>
+                    <span x-show="hover" x-transition>Instagram</span>
+                </a>
+                <a href="https://tiktok.com/@attack.po" target="_blank" class="social-btn tiktok"
+                   x-data="{ hover: false }"
+                   @mouseenter="hover = true"
+                   @mouseleave="hover = false">
+                    <i class='bx bxl-tiktok'></i>
+                    <span x-show="hover" x-transition>TikTok</span>
+                </a>
+            </div>
+
+            <a href="#about" class="cta-btn">
+                <span>زیاتر بزانە</span>
+                <i class='bx bx-down-arrow-alt'></i>
+            </a>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section" x-intersect="currentSection = 'about'">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">دەربارەی من</h2>
+            <div class="about-content">
+                <div class="about-image" data-aos="fade-right">
+                    <div class="image-wrapper">
+                        <img src="logo.jpg" alt="دەربارەی attack.po">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+                <div class="about-text" data-aos="fade-left">
+                    <h3>گەشەپێدەری Full Stack و شارەزای Flutter</h3>
+                    <p>ئێمە گەشەپێدەرێکی شارەزاین لە دروستکردنی وێبسایت هەموو جۆرە سیستەمێک و ئەپی مۆبایل. شارەزایی تەواومان هەیە لە نووسینی کۆدی پاک و خێرا بە زمانە جیاوازەکانی بەرنامەسازی. لە <strong>HTML</strong> و <strong>CSS</strong>ەوە بۆ دروستکردنی ڕووکاری جوان، <strong>JavaScript</strong> بۆ کارلێککاری، <strong>Alpine.js</strong> بۆ بەرنامە سووکەکان، هەروەها شارەزای لە فریموۆرکەکانی <strong>Tailwind CSS</strong> و <strong>Bootstrap</strong> بۆ دیزاینی خێرا و پرۆفیشناڵ.</p>
+                    <p>شارەزاین لە فریموۆرکی بەهێزی <strong>Laravel</strong> بۆ دروستکردنی سیستەمی وێبی گەورە و ئاڵۆز، هەروەها <strong>Livewire</strong> بۆ دروستکردنی بەرنامە پەیوەندیبە PHP بێ نووسینی JavaScript . وەک گەشەپێدەرێکی <strong>Flutter</strong>، ئەپە جوانەکان دروست دەکەم بۆ iOS و Android بە یەک کۆد. ئێمە دەتوانین پڕۆژەکانت لە سەرەتاوە تا کۆتایی تەواو بکەم، لە دیزاینەوە تا کۆدنووسی و بڵاوکردنەوە.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <i class='bx bx-code-block'></i>
+                            <h4>20+</h4>
+                            <p>پڕۆژەی وێب</p>
+                        </div>
+                        <div class="stat-item">
+                            <i class='bx bxl-flutter'></i>
+                            <h4>5+</h4>
+                            <p>ئەپی Flutter</p>
+                        </div>
+                        <div class="stat-item">
+                            <i class='bx bx-server'></i>
+                            <h4>5+</h4>
+                            <p> ئەزموون</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services-section" x-intersect="currentSection = 'services'">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">خزمەتگوزاریەکانم</h2>
+            <div class="services-grid">
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class='bx bxl-html5'></i>
+                    </div>
+                    <h3>HTML & CSS</h3>
+                    <p>دروستکردنی وێبسایتی وەڵامدەر و جوان بە HTML5 و CSS3 پێشکەوتوو، بە دیزاینی مۆدێرن و خێرا.</p>
+                </div>
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class='bx bxl-laravel'></i>
+                    </div>
+                    <h3>Laravel & Livewire</h3>
+                    <p>دروستکردنی سیستەمی وێبی بەهێز و ئاڵۆز بە Laravel و Livewire بۆ بەرنامە پەیوەندی دارەکان.</p>
+                </div>
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class='bx bxl-flutter'></i>
+                    </div>
+                    <h3>ئەپی مۆبایلی Flutter</h3>
+                    <p>دروستکردنی ئەپی  مۆبایل بۆ iOS و Android بە بەکارهێنانی Flutter.</p>
+                </div>
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="service-icon">
+                        <i class='bx bxl-javascript'></i>
+                    </div>
+                    <h3>JavaScript & Alpine.js</h3>
+                    <p>بەرنامەسازی کارلێککار بە JavaScript و Alpine.js بۆ ئەپە سووک و خێراکان بە کۆدێکی کەم.</p>
+                </div>
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="service-icon">
+                        <i class='bx bxl-tailwind-css'></i>
+                    </div>
+                    <h3>Tailwind & Bootstrap</h3>
+                    <p>دیزاینی خێرا و مۆدێرن بە Tailwind CSS و Bootstrap بۆ وێبسایتی وەڵامدەر و پڕۆفیشناڵ.</p>
+                </div>
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="600">
+                    <div class="service-icon">
+                        <i class='bx bx-code-block'></i>
+                    </div>
+                    <h3>پڕۆژەی تەواو</h3>
+                    <p>جێبەجێکردنی پڕۆژەی تەواو لە دیزاینەوە تا کۆدنووسی و بڵاوکردنەوە، بە تەکنەلۆژیای پێشکەوتوو.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section" x-intersect="currentSection = 'contact'">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">پەیوەندیم پێوە بکە</h2>
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="social-links-footer">
+                        <h4>پەیوەندیامان پێوە بکە</h4>
+                        <div class="footer-social">
+                            <a href="https://t.me/bliind1233" target="_blank" class="social-icon telegram">
+                                <i class='bx bxl-telegram'></i>
+                            </a>
+                            <a href="https://snapchat.com/add/bliind.i0" target="_blank" class="social-icon snapchat">
+                                <i class='bx bxl-snapchat'></i>
+                            </a>
+                            <a href="#" target="_blank" class="social-icon instagram">
+                                <i class='bx bxl-instagram'></i>
+                            </a>
+                            <a href="https://tiktok.com/@attack.po" target="_blank" class="social-icon tiktok">
+                                <i class='bx bxl-tiktok'></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="logo.jpg" alt="Logo">
+                    <p>گەشەپێدەر | Programmer| Mobile App dev</p>
+                </div>
+                <p class="copyright">&copy; 2024 attack.po. هەموو مافەکان پارێزراون.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top"
+            x-show="scrolled"
+            x-transition
+            @click="window.scrollTo({top: 0, behavior: 'smooth'})">
+        <i class='bx bx-up-arrow-alt'></i>
+    </button>
+
+    <audio autoplay loop>
+        <source src="snaptik_7365255944353107205_hd.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
